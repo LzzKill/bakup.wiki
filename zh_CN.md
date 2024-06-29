@@ -40,6 +40,14 @@ t:addPackage_list({
 t:addPackage_list({
     { "lua" }
 })
+简单说明一下，如果一次性要安装多个软件包而配置信息不变的话，可以这么写
+```lua
+t:addPackage_list({
+    {"Package1", "Package2" ...},
+    -- Config
+})
+```
+
 ```
 好吧，就这些东西，安装一下。
 ```lua
